@@ -1,10 +1,12 @@
-<picture>
+<<picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg">
   <img alt="Máximo López — Linux Administration, DevOps, and Cloud" src="./assets/banner-dark.svg" width="100%">
 </picture>
 
-## Máximo López
+<p align="right"><strong>English</strong> · <a href="./README.es.md">Español</a></p>
+
+# Máximo López
 
 Information Systems Engineering & AI student at **UTN FRLP**, specializing in **Linux administration, infrastructure hardening, networking, and DevOps workflows**. Teaching Assistant for *Programming Paradigms* and *Syntax & Semantics of Languages*.
 
@@ -38,4 +40,4 @@ Information Systems Engineering & AI student at **UTN FRLP**, specializing in **
 
 ### Contact
 
-[LinkedIn](https://www.linkedin.com/in/maximolopez-it/) · [Email](mailto:maxlopez.2005@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/maximolopez-it/) · [maxlopez.2005@gmail.com](mailto:maxlopez.2005@gmail.com)
